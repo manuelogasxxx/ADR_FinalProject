@@ -62,7 +62,7 @@ while true; do
     case $opcion in
         1) ejecutar_modulo "mod_usuarios_grupos.sh" ;;
         2) ejecutar_modulo "mod_procesos_auto.sh" ;;
-        3) ejecutar_modulo "mod_respaldo_tar.sh" ;;
+        3) ejecutar_modulo "adr.sh" ;;
         4) ejecutar_modulo "mod_respaldo_adv.sh" ;;
         5) ejecutar_modulo "mod_monitoreo_web.sh" ;;
         6) ejecutar_modulo "mod_monitoreo_red.sh" ;;
